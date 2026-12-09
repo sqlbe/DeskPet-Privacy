@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeskPet - mini AI · 개인정보처리방침 / Privacy Policy</title>
+<style>
+  :root { --bg:#fffbf5; --ink:#4a3a30; --sub:#8a7a70; --line:#eadfd3; --accent:#e8734a; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 "Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif; }
+  main { max-width:820px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  .date { color:var(--sub); font-size:14px; }
+  nav a { color:var(--accent); margin-right:12px; }
+  table { border-collapse:collapse; width:100%; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#fff1e2; }
+  .lang { margin-top:48px; }
+</style>
+</head>
+<body>
+<main>
+<h1>DeskPet - mini AI 개인정보처리방침</h1>
+<div class="date">시행일: 2026년 12월 9일</div>
+<nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
+
+<section id="ko">
+<p>DeskPet - mini AI(이하 "앱")는 바탕화면에서 지내는 AI 펫 앱입니다. 앱 개발자는 <b>별도의 서버를 운영하지 않으며, 사용자의 정보를 수집·보관하지 않습니다.</b> 앱의 모든 설정과 기록은 사용자의 PC 안에만 저장됩니다.</p>
+
+<h2>1. PC 안에만 저장되는 정보</h2>
+<ul>
+  <li>펫 이름·상태(포만감·기분 등), 설정, 대화 기록 일부, 알람: <code>%APPDATA%\DeskPet</code> (Mac: <code>~/.config/DeskPet</code>)</li>
+  <li>AI API 키, 메일 비밀번호·로그인 토큰: Windows 데이터 보호(DPAPI)로 <b>암호화</b>해 저장하며, 이 PC·이 계정에서만 풀 수 있습니다.</li>
+  <li>앱을 지우거나 위 폴더를 지우면 모두 삭제됩니다.</li>
+</ul>
+
+<h2>2. 사용자가 켠 기능을 위해 외부로 보내는 정보</h2>
+<p>아래 기능은 사용자가 직접 켜거나 입력했을 때만 동작하며, 각 서비스로 직접 연결됩니다 (앱 개발자를 거치지 않습니다).</p>
+<table>
+<tr><th>기능</th><th>보내는 곳</th><th>보내는 내용</th></tr>
+<tr><td>AI 대화 · 말 명령 해석</td><td>Google Gemini 또는 Anthropic Claude (사용자의 API 키 사용)</td><td>사용자가 쓴 대화 내용, 펫 캐릭터 설명, (먼저 말 걸기를 켠 경우) 지금 쓰는 프로그램 이름</td></tr>
+<tr><td>말로 하기 · 말 명령 받아쓰기</td><td>Google Gemini</td><td>마이크 버튼을 누른 동안 녹음한 짧은 음성</td></tr>
+<tr><td>날씨 알림</td><td>Open-Meteo</td><td>설정한 지역의 위도·경도</td></tr>
+<tr><td>지역 찾기 · 주변 맛집</td><td>OpenStreetMap (Nominatim · Overpass)</td><td>입력한 주소, 위도·경도</td></tr>
+<tr><td>새 메일 알림</td><td>사용자의 메일 서버 (Gmail, 네이버, Microsoft 등, IMAP)</td><td>메일 계정 로그인 정보 — 새 메일의 보낸 사람·제목만 읽고, 본문은 읽지 않습니다</td></tr>
+<tr><td>Microsoft 계정 로그인</td><td>Microsoft (login.microsoftonline.com)</td><td>메일 읽기 권한을 위한 표준 로그인 (비밀번호는 앱에 저장되지 않음)</td></tr>
+<tr><td>구매</td><td>Microsoft Store</td><td>구매·결제는 Microsoft Store 가 처리하며, 앱은 구매 여부만 확인합니다</td></tr>
+</table>
+<p>각 서비스의 정보 처리는 해당 회사의 개인정보처리방침을 따릅니다. 예: Google Gemini 무료 사용 시 대화가 서비스 개선에 쓰일 수 있습니다.</p>
+
+<h2>3. PC 안에서만 처리하는 정보</h2>
+<ul>
+  <li>Windows 알림 키워드 기능을 켜면, 다른 앱의 알림 글자를 PC 안에서만 키워드와 비교합니다. 외부로 보내지 않습니다.</li>
+  <li>펫이 창 위를 걸어 다니기 위해 열린 창의 위치·크기와 바탕화면 아이콘 위치를 읽습니다. 저장하거나 보내지 않습니다.</li>
+  <li>자리 비움(마우스·키보드 사용 여부)만 확인하며, 입력 내용은 읽지 않습니다.</li>
+</ul>
+
+<h2>4. 마이크</h2>
+<p>마이크는 사용자가 [말로 하기]·[말로 명령]을 누르거나 음성 대화 모드를 켰을 때만 사용합니다.</p>
+
+<h2>5. 어린이</h2>
+<p>앱은 어린이의 개인정보를 따로 수집하지 않습니다. AI 대화는 사용자가 직접 입력한 API 키로만 동작합니다.</p>
+
+<h2>6. 광고 · 분석</h2>
+<p>앱에는 광고, 사용 통계, 추적 도구가 없습니다.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보 관련 문의: <b>[연락처 이메일]</b></p>
+<p>이 방침이 바뀌면 이 페이지에 바뀐 날짜와 함께 알립니다.</p>
+</section>
+
+<section id="en" class="lang">
+<h1>DeskPet - mini AI Privacy Policy</h1>
+<div class="date">Effective: December 9, 2026</div>
+<p>DeskPet - mini AI ("the app") is an AI pet that lives on your desktop. The developer <b>runs no server and does not collect or keep your information.</b> All settings and records stay on your PC.</p>
+
+<h2>1. Stored only on your PC</h2>
+<ul>
+  <li>Pet name and status, settings, part of the chat history, alarms: <code>%APPDATA%\DeskPet</code> (Mac: <code>~/.config/DeskPet</code>).</li>
+  <li>AI API keys and mail passwords / sign-in tokens are <b>encrypted</b> with Windows Data Protection (DPAPI) and can only be read on this PC and account.</li>
+  <li>Uninstalling the app or deleting that folder removes everything.</li>
+</ul>
+
+<h2>2. Sent out only for features you turn on</h2>
+<p>These features work only when you turn them on or enter the details, and connect directly to each service (never through the developer).</p>
+<table>
+<tr><th>Feature</th><th>Sent to</th><th>What is sent</th></tr>
+<tr><td>AI chat · understanding voice commands</td><td>Google Gemini or Anthropic Claude (with your own API key)</td><td>What you write, the pet's character description, and (if "AI starts conversations" is on) the name of the app you're using</td></tr>
+<tr><td>Speak · voice command transcription</td><td>Google Gemini</td><td>The short audio recorded while the mic button is active</td></tr>
+<tr><td>Weather alerts</td><td>Open-Meteo</td><td>Latitude/longitude of the area you set</td></tr>
+<tr><td>Area search · nearby places</td><td>OpenStreetMap (Nominatim · Overpass)</td><td>The address you enter, latitude/longitude</td></tr>
+<tr><td>New mail alerts</td><td>Your mail server (Gmail, Naver, Microsoft, etc., via IMAP)</td><td>Your mail sign-in — only the sender and subject of new mail are read, never the body</td></tr>
+<tr><td>Sign in with Microsoft</td><td>Microsoft (login.microsoftonline.com)</td><td>Standard sign-in for mail access (your password is not stored by the app)</td></tr>
+<tr><td>Purchases</td><td>Microsoft Store</td><td>Payments are handled by the Microsoft Store; the app only checks what you own</td></tr>
+</table>
+<p>Each service handles data under its own privacy policy. For example, free Google Gemini usage may be used to improve its services.</p>
+
+<h2>3. Processed only on your PC</h2>
+<ul>
+  <li>With notification keywords on, the text of other apps' notifications is compared with your keywords on your PC only and never sent anywhere.</li>
+  <li>To walk on windows, the app reads the position and size of open windows and desktop icons. This is not stored or sent.</li>
+  <li>It checks only whether you are away (mouse/keyboard activity), never what you type.</li>
+</ul>
+
+<h2>4. Microphone</h2>
+<p>The microphone is used only when you press [Speak] / [Command] or turn on voice chat mode.</p>
+
+<h2>5. Children</h2>
+<p>The app does not separately collect children's information. AI chat works only with an API key you enter yourself.</p>
+
+<h2>6. Ads and analytics</h2>
+<p>The app contains no ads, usage analytics or tracking.</p>
+
+<h2>7. Contact</h2>
+<p>Privacy questions: <b>[contact email]</b></p>
+<p>If this policy changes, this page will be updated with the new date.</p>
+</section>
+</main>
+</body>
+</html>
